@@ -1,0 +1,14 @@
+{
+    "Rules": [
+        {
+            "ID": "DeleteLogsAfter30Days",
+            "Status": "Enabled",
+            "Filter": {
+                "Prefix": "logs-backup/"
+            },
+            "Expiration": {
+                "Days": 30
+            }
+        }
+    ]
+}
